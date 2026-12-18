@@ -1,0 +1,13 @@
+student_id,student_name,class_name,gender,math,science,english,computer,social_science,attendance,total_marks,percentage,result,grade
+1,Aarav Sharma,Class 10,Male,85,78,92,88,90,95,433,86.6,Pass,A
+2,Diya Verma,Class 10,Female,92,89,95,94,91,98,461,92.2,Pass,A+
+3,Rohan Kumar,Class 10,Male,67,72,70,65,74,69,348,69.6,Pass,C
+4,Ananya Singh,Class 10,Female,76,84,81,79,86,82,406,81.2,Pass,A
+5,Kabir Yadav,Class 10,Male,55,61,58,63,60,57,297,59.4,Pass,D
+6,Meera Gupta,Class 10,Female,88,91,87,93,89,94,448,89.6,Pass,A
+7,Ishaan Das,Class 10,Male,73,68,75,71,70,77,357,71.4,Pass,B
+8,Sana Khan,Class 10,Female,96,94,97,95,93,99,475,95.0,Pass,A+
+9,Arjun Patel,Class 10,Male,42,50,47,55,49,45,243,48.6,Pass,E
+10,Pooja Mishra,Class 10,Female,81,86,79,84,88,85,418,83.6,Pass,A
+11,Dev Raj,Class 10,Male,64,59,66,62,68,65,319,63.8,Pass,C
+12,Ira Roy,Class 10,Female,90,87,92,89,94,91,452,90.4,Pass,A+
