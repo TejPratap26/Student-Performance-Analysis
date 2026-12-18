@@ -1,0 +1,13 @@
+student_id,student_name,class_name,gender,math,science,english,computer,social_science,attendance
+1,Aarav Sharma,Class 10,Male,85,78,92,88,90,95
+2,Diya Verma,Class 10,Female,92,89,95,94,91,98
+3,Rohan Kumar,Class 10,Male,67,72,70,65,74,69
+4,Ananya Singh,Class 10,Female,76,84,81,79,86,82
+5,Kabir Yadav,Class 10,Male,55,61,58,63,60,57
+6,Meera Gupta,Class 10,Female,88,91,87,93,89,94
+7,Ishaan Das,Class 10,Male,73,68,75,71,70,77
+8,Sana Khan,Class 10,Female,96,94,97,95,93,99
+9,Arjun Patel,Class 10,Male,42,50,47,55,49,45
+10,Pooja Mishra,Class 10,Female,81,86,79,84,88,85
+11,Dev Raj,Class 10,Male,64,59,66,62,68,65
+12,Ira Roy,Class 10,Female,90,87,92,89,94,91
